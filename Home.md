@@ -9,7 +9,7 @@ Abhir Elandasserry | Kristine Mallari | Tevo Saks | Marlene Veum
 
 **April 11, 2021**
 
->  “We envision a world where all individuals and businesses can sell goods and services they own, make, or build in a peer-to-peer token economy using Chainlink's secure blockchain middleware using Oracles that act as a bridge between smart contracts and off-chain data feeds.”
+>  “We envision a world where individuals and businesses can sell goods and services they own, make or build in a peer-to-peer token economy with Chainlink's secure blockchain middleware using Oracles that act as a bridge between smart contracts and off-chain data feeds.”
 >   — Marlene Veum, Bchainify Non-Profit Co-Founder & Team Member
 
 
@@ -18,7 +18,7 @@ Abhir Elandasserry | Kristine Mallari | Tevo Saks | Marlene Veum
 Our project is to build a supply chain inventory management solution using Oracles to pull in product information from multiple off-chain data sources including:
 
 * Universal Product Code (UPC)
-The United States, Canada, the United Kingdom, Australia, New Zealand and many other countries generally use barcodes known as Universal Product Codes (UPCs).
+The United States, Canada, the United Kingdom, Australia, New Zealand, and many other countries generally use barcodes known as Universal Product Codes (UPCs).
 
 * Global Trade Identifier (GTIN13)
 The GTIN is a globally unique 14-digit number used to identify trade items, products, or services. GTIN is also an umbrella term that refers to the entire family of UCC.
@@ -33,7 +33,7 @@ Amazon Standard Identification Number (ASIN) is a ten-digit alphanumeric code th
 
 Our solution also aims to support custom off-chain data sources to create custom QR-Codes with information for the product or good using a non-fungible-tokens (NFT) for DApps running on Chainlink.  
 
-We will also apply for the [Chainlink Community Social Impact Grant](https://blog.chain.link/introducing-the-chainlink-community-grant-program/) to continue building our solution on Chainlink to enable a peer-to-peer fairtrade open-source marketplace to enable financial inclusion and empower underrepresented people and economies world-wide.**.**
+We will also apply for the [Chainlink Community Social Impact Grant](https://blog.chain.link/introducing-the-chainlink-community-grant-program/) to continue building our solution on Chainlink to enable a peer-to-peer fairtrade open-source marketplace to enable financial inclusion and empower underrepresented people and economies worldwide.**.**
 
 See our Project Github repo for more details.
 
