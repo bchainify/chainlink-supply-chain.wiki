@@ -5,7 +5,7 @@
 
 ## Our Team
 
-**Kristine Mallari** United States | [Bchainify Chainvote Design Lead & Content Creating 
+**Kristine Mallari** United States | [Bchainify Design Lead & Content Creating 
 
 **Abhir Elandasserry** United States | [Chainlink Developer  
 
