@@ -29,8 +29,9 @@ Books often use the International Standard Book Number (ISBN) barcode format, wh
 GLOBAL TRADE IDENTIFIER (GTIN13)
 
 Amazon (ASIN)
+Amazon Standard Identification Number (ASIN) is a ten-digit alphanumeric code that identifies products on Amazon. It's unique for each product and is assigned when you create a new product in Amazon's catalog.
 
-Our solution also aims to utilize a custom off-chain data source to create custom QR-Codes or tracking tokens for DApps running on Chainlink.  
+Our solution also aims to support custom off-chain data sources to create custom QR-Codes with information for the product or good using a non-fungible-tokens (NFT) for DApps running on Chainlink.  
 
 We will also apply for the [Chainlink Community Social Impact Grant](https://blog.chain.link/introducing-the-chainlink-community-grant-program/) to continue building our solution on Chainlink to enable a peer-to-peer fairtrade open-source marketplace to enable financial inclusion and empower underrepresented people and economies world-wide.**.**
 
