@@ -11,7 +11,7 @@ Abhir Elandasserry | Kristine Mallari | Hakeem Oréwọlé | Tevo Saks | Marlene
 **April 11, 2021**
 
 ## Inspiration
->  We envision a world where individuals and businesses can sell goods and services they own, make or build in a peer-to-peer token economy with Chainlink's secure blockchain middleware using Oracles that act as a bridge between smart contracts and off-chain data feeds.  We want to empower underrepresented people and economies worldwide with our peer-to-peer fairtrade open-source marketplace.   We are a global team and have traveled and lived in many countries where the local communities and families will benefit from our solution.  
+>  We envision a world where individuals and businesses can sell goods and services they own, make or build in a peer-to-peer token economy with Chainlink's secure blockchain middleware using Oracles that act as a bridge between smart contracts and off-chain data feeds.  We want to empower underrepresented people and economies worldwide with our peer-to-peer fairtrade blockchain marketplace.   We are a global team and have traveled and lived in many countries where the local communities and families will benefit from our solution.  
 
 ## What it does
 Our project is a Frontend **Market-on-Chain** dApp and supply chain inventory management solution using Chainlink Oracles to pull in product information from multiple off-chain data sources including:
