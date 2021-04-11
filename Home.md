@@ -15,20 +15,20 @@ Abhir Elandasserry | Kristine Mallari | Tevo Saks | Marlene Veum
 
 ## Abstract
 
-Our project is to build a supply chain inventory management solution using Oracles to pull in product information from multiple off-chain data sources:
+Our project is to build a supply chain inventory management solution using Oracles to pull in product information from multiple off-chain data sources including:
 
-UNIVERSAL PRODUCT CODE (UPC)
+* Universal Product Code (UPC)
 The United States, Canada, the United Kingdom, Australia, New Zealand and many other countries generally use barcodes known as Universal Product Codes (UPCs).
 
-INTERNATIONAL ARTICLE NUMBER (EAN) & EAN13 (European Article Number an extension of UPC)
+* Global Trade Identifier (GTIN13)
+The GTIN is a globally unique 14-digit number used to identify trade items, products, or services. GTIN is also an umbrella term that refers to the entire family of UCC.
+International Article Number (EAN) & EAN13 (European Article Number an extension of UPC)
 Merchants in Europe and other areas around the world often use a barcode type known as an International Article Number (EAN, since it was formerly known as European Article Number).
 
-INTERNATIONAL STANDARD BOOK NUMBER (ISBN)
+* International Standard Book Number (ISBN)
 Books often use the International Standard Book Number (ISBN) barcode format, which is compatible with EAN barcodes.
 
-GLOBAL TRADE IDENTIFIER (GTIN13)
-
-Amazon (ASIN)
+* Amazon (ASIN)
 Amazon Standard Identification Number (ASIN) is a ten-digit alphanumeric code that identifies products on Amazon. It's unique for each product and is assigned when you create a new product in Amazon's catalog.
 
 Our solution also aims to support custom off-chain data sources to create custom QR-Codes with information for the product or good using a non-fungible-tokens (NFT) for DApps running on Chainlink.  
