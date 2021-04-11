@@ -34,6 +34,8 @@ And many more.... Our solution also aims to support custom off-chain data source
 
 See our Project Github repo for more details https://github.com/bchainify/chainlink-supply-chain/wiki.
 
+<img src="https://github.com/bchainify/chainlink-supply-chain/blob/main/mktg/BChainify_Market-on-Chain_dApp.png" width="60%" height="60%">
+
 ## How we built it
 Frontend: React, javascript, HTML
 Contract: Solidity
