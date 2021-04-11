@@ -9,9 +9,9 @@ Abhir Elandasserry | Kristine Mallari | Tevo Saks | Marlene Veum
 
 **April 11, 2021**
 
->  “We envision a world where all individuals and businesses can sell goods and services they own, make or build in a peer-to-peer token economy using Chainlink's secure blockchain middleware using Oracles that act as a bridge between smart contracts and off-chain data feeds.”
+>  “We envision a world where all individuals and businesses can sell goods and services they own, make, or build in a peer-to-peer token economy using Chainlink's secure blockchain middleware using Oracles that act as a bridge between smart contracts and off-chain data feeds.”
 
->              — Marlene Veum, Bchainify Non-Profit Co-Founder & Team Member
+             — Marlene Veum, Bchainify Non-Profit Co-Founder & Team Member
 
 ## Abstract
 
