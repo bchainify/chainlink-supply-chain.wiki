@@ -11,12 +11,12 @@ Abhir Elandasserry | Kristine Mallari | Hakeem Oréwọlé | Tevo Saks | Marlene
 **April 11, 2021**
 
 ## Inspiration
->  We envision a world where individuals and businesses can sell goods and services they own, make or build in a peer-to-peer token economy with Chainlink's secure blockchain middleware using Oracles that act as a bridge between smart contracts and off-chain data feeds.  We want to empower underrepresented people and economies worldwide with our peer-to-peer fairtrade open-source marketplace.   We are a global team and have traveled and lived in many countries where the local communities will benefit from our solution.  
+>  We envision a world where individuals and businesses can sell goods and services they own, make or build in a peer-to-peer token economy with Chainlink's secure blockchain middleware using Oracles that act as a bridge between smart contracts and off-chain data feeds.  We want to empower underrepresented people and economies worldwide with our peer-to-peer fairtrade open-source marketplace.   We are a global team and have traveled and lived in many countries where the local communities and families will benefit from our solution.  
 
 ## What it does
-Our project is a Frontend **Market-on-Chain** dApp and supply chain inventory management solution using Oracles to pull in product information from multiple off-chain data sources including:
+Our project is a Frontend **Market-on-Chain** dApp and supply chain inventory management solution using Chainlink Oracles to pull in product information from multiple off-chain data sources including:
 
-* Universal Product Code (UPC)
+* GS1 US Data Hub Universal Product Code (UPC)
 The United States, Canada, the United Kingdom, Australia, New Zealand, and many other countries generally use barcodes known as Universal Product Codes (UPCs).
 
 * Global Trade Identifier (GTIN13)
@@ -32,8 +32,6 @@ Amazon Standard Identification Number (ASIN) is a ten-digit alphanumeric code th
 
 And many more.... Our solution also aims to support custom off-chain data sources to create custom QR-Codes with information for the product or good using a non-fungible-tokens (NFT) for DApps running on Chainlink.  
 
-We are submitting our project for [Chainlink Community Social Impact Grant](https://blog.chain.link/introducing-the-chainlink-community-grant-program/) to continue building our solution on Chainlink to enable a peer-to-peer fairtrade open-source marketplace to enable financial inclusion and empower underrepresented people and economies worldwide.**.**
-
 See our Project Github repo for more details https://github.com/bchainify/chainlink-supply-chain/wiki.
 
 ## How we built it
@@ -45,9 +43,10 @@ Backend: Chainlink Testnet
 Latency with transactions on Testnet
 
 ## Accomplishments that we're proud of
-We 
+We are a global team that uses our time, talent, and passion to develop solutions for social impact using emerging technologies.  
 
 ## What we learned
-
+We learned how to use Oracles for pulling data off-chain from multiple data sources that follow international standards for product information that enables trading with partners around the world.  We also learned how to incorporate the production details into our Smart Contract using Chainlink platform features and their Testnet.  We researched supply chain use cases for blockchain and developed our solution from personal experience and the desire to foster innovation, entrepreneurship, and social impact. 
 
 ## What's next for Market-on-Chain
+We are submitting our project for [Chainlink Community Social Impact Grant](https://blog.chain.link/introducing-the-chainlink-community-grant-program/) to continue building our solution on Chainlink to enable a peer-to-peer fairtrade blockchain marketplace for financial inclusion to empower underrepresented people and economies worldwide.
