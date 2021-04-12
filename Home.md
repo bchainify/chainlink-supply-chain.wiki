@@ -22,7 +22,7 @@ The United States, Canada, the United Kingdom, Australia, New Zealand, and many 
 * Global Trade Identifier (GTIN13)
 The GTIN is a globally unique 14-digit number used to identify trade items, products, or services. GTIN is also an umbrella term that refers to the entire family of UCC.
 
-*International Article Number (EAN) & EAN13 (European Article Number an extension of UPC)
+* International Article Number (EAN) & EAN13 (European Article Number an extension of UPC)
 Merchants in Europe and other areas around the world often use a barcode type known as an International Article Number (EAN, since it was formerly known as European Article Number).
 
 * International Standard Book Number (ISBN)
