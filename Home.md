@@ -21,7 +21,8 @@ The United States, Canada, the United Kingdom, Australia, New Zealand, and many 
 
 * Global Trade Identifier (GTIN13)
 The GTIN is a globally unique 14-digit number used to identify trade items, products, or services. GTIN is also an umbrella term that refers to the entire family of UCC.
-International Article Number (EAN) & EAN13 (European Article Number an extension of UPC)
+
+*International Article Number (EAN) & EAN13 (European Article Number an extension of UPC)
 Merchants in Europe and other areas around the world often use a barcode type known as an International Article Number (EAN, since it was formerly known as European Article Number).
 
 * International Standard Book Number (ISBN)
@@ -32,7 +33,7 @@ Amazon Standard Identification Number (ASIN) is a ten-digit alphanumeric code th
 
 And many more.... Our solution also aims to support custom off-chain data sources to create custom QR-Codes with information for the product or good using a non-fungible-tokens (NFT) for DApps running on Chainlink.  
 
-See our Project Github repo for more details https://github.com/bchainify/chainlink-supply-chain/wiki.
+See our Project Github repo for more details https://github.com/bchainify/chainlink-supply-chain
 
 <img src="https://github.com/bchainify/chainlink-supply-chain/blob/main/mktg/BChainify_Market-on-Chain_dApp.png" width="60%" height="60%">
 
@@ -42,13 +43,13 @@ Contract: Solidity
 Backend: Chainlink Testnet
 
 ## Challenges we ran into
-Latency with transactions on Testnet
+Latency with transactions on an Ethereum compatible Testnet
 
 ## Accomplishments that we're proud of
 We are a global team that uses our time, talent, and passion to develop solutions for social impact using emerging technologies.  
 
 ## What we learned
-We learned how to use Oracles for pulling data off-chain from multiple data sources that follow international standards for product information that enables trading with partners around the world.  We also learned how to incorporate the production details into our Smart Contract using Chainlink platform features and their Testnet.  We researched supply chain use cases for blockchain and developed our solution from personal experience and the desire to foster innovation, entrepreneurship, and social impact. 
+We learned how to use Oracles for pulling data off-chain from multiple data sources that follow international standards for product information that enables trading with partners around the world.  We also learned how to incorporate the production details into our Smart Contract using Chainlink platform features and a Testnet.  We researched supply chain use cases for blockchain and developed our solution from personal experience and the desire to foster innovation, entrepreneurship, and social impact. 
 
 ## What's next for Market-on-Chain
 We are submitting our project for [Chainlink Community Social Impact Grant](https://blog.chain.link/introducing-the-chainlink-community-grant-program/) to continue building our solution on Chainlink to enable a peer-to-peer fairtrade blockchain marketplace for financial inclusion to empower underrepresented people and economies worldwide.
